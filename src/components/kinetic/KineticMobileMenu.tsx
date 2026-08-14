@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import CalendlyButton from "@/components/CalendlyButton";
 
@@ -9,11 +9,11 @@ const ITEMS: Item[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Work", href: "/work" },
-  { label: "Resume", href: "/resume" },
 ];
 
 export default function KineticMobileMenu({ active }: { active: string }) {
   const [open, setOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
 
   // Close on route change / resize above breakpoint
   useEffect(() => {
@@ -21,6 +21,20 @@ export default function KineticMobileMenu({ active }: { active: string }) {
     window.addEventListener("resize", close);
     return () => window.removeEventListener("resize", close);
   }, []);
+
+  // Escape closes the menu and returns focus to the toggle, so keyboard
+  // users are never stranded inside the dropdown.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   // Prevent body scroll when open
   useEffect(() => {
@@ -31,6 +45,7 @@ export default function KineticMobileMenu({ active }: { active: string }) {
   return (
     <>
       <button
+        ref={toggleRef}
         className="kmobile-toggle"
         aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}

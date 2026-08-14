@@ -26,7 +26,6 @@ export default function MobileMenu() {
         <nav className="kinetic-mobile-nav">
           <Link href="/about" onClick={closeMenu}>About Me</Link>
           <Link href="/work" onClick={closeMenu}>Work</Link>
-          <Link href="/resume" onClick={closeMenu}>Resume</Link>
           <a
             href="https://linkedin.com/in/danhoeller"
             target="_blank"

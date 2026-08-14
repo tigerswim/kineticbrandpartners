@@ -31,12 +31,14 @@ export default function Home() {
             zIndex: 3,
           }}
         >
-          <span className="eyebrow">Marketing Executive · Atlanta, GA</span>
+          <span className="eyebrow">
+            Brand &amp; Product Marketing Strategy · Atlanta, GA
+          </span>
           <SpringHeadline lead="Marketing in" emphasis="motion." />
           <p className="body" style={{ marginTop: "2rem" }}>
-            15+ years. Fortune 50 to Fortune 1000. I run full P&amp;Ls, build
-            teams from scratch, and make work that wins awards and moves
-            revenue.
+            Kinetic Brand Partners helps small and mid-tier consumer brands
+            get clear on what they stand for, then build the product marketing
+            muscle to say it the same way every time.
           </p>
           <div
             style={{
@@ -48,36 +50,46 @@ export default function Home() {
             }}
           >
             <CalendlyButton className="btn">
-              Schedule a Meeting <span>&rarr;</span>
+              Start a conversation <span>&rarr;</span>
             </CalendlyButton>
-            <a className="link" href="#story">
-              Meet the operator &darr;
+            <a className="btn-ghost" href="/work">
+              See the work
             </a>
             <a
-              className="link"
-              href="https://linkedin.com/in/danhoeller"
-              target="_blank"
-              rel="noopener noreferrer"
+              className="btn-ghost"
+              href="mailto:letstalk@kineticbrandpartners.com"
             >
-              LinkedIn
+              letstalk@kineticbrandpartners.com
             </a>
           </div>
         </header>
 
         <section
           className="chapter container"
-          id="story"
+          id="practice"
           style={{ overflow: "hidden" }}
         >
           <div className="portrait-grid">
             <div className="portrait-inner">
               <div className="ch-tag">
-                <span className="idx">01 /</span> The Operator
+                <span className="idx">01 /</span> The Practice
               </div>
               <p className="ch-quote" data-reveal>
-                I don&apos;t manage from a distance. Two Clio Awards and a{" "}
-                <span className="em">$100MM+ P&amp;L</span> will tell you the
-                approach works.
+                Good positioning is the thing your team reaches for when they
+                have to make a call without you in the room;{" "}
+                <span className="em">that&apos;s the whole test.</span>
+              </p>
+              <p className="body" data-reveal style={{ marginTop: "1.6rem" }}>
+                Kinetic Brand Partners is a hands-on practice led by Dan
+                Hoeller. Most brands I meet don&apos;t have a strategy problem;
+                they have a translation problem. The product intent is clear at
+                the top, and somewhere between merchandising, creative, and the
+                shelf it goes soft.
+              </p>
+              <p className="body" data-reveal>
+                Closing that gap is what I get hired for, and it happens in the
+                room with your team rather than in a deck handed over at the
+                end.
               </p>
             </div>
             <FramedImage
@@ -92,92 +104,98 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="chapter container">
-          <div className="split">
-            <FramedImage
-              src="/images/Ironman-sketch.webp"
-              alt="Ironman"
-              width={533}
-              height={800}
-              ratio="2/3"
-            />
+        <section className="chapter container" id="services">
+          <div className="ch-tag">
+            <span className="idx">02 /</span> What We Do
+          </div>
+          <h2 className="sec-title" data-reveal>
+            Four services that all come back to the same thing:{" "}
+            <b>keeping the product story intact</b> from the first brief to the
+            last touchpoint.
+          </h2>
+          <div className="cards cards--services">
+            <TiltCard className="pcard--lead">
+              <div className="num">01</div>
+              <h3>Product Marketing &amp; GTM</h3>
+              <p>
+                Standing up the function that connects merchandising and
+                product to creative and sales, with briefs and a launch rhythm
+                people actually follow. This is the work I&apos;m doing right
+                now at Ashley, at the largest scale it comes in.
+              </p>
+            </TiltCard>
+            <TiltCard>
+              <div className="num">02</div>
+              <h3>Brand Strategy &amp; Positioning</h3>
+              <p>
+                What you stand for and who it&apos;s for, defined sharply
+                enough that your team can act on it without checking first.
+              </p>
+            </TiltCard>
+            <TiltCard>
+              <div className="num">03</div>
+              <h3>Messaging &amp; Content Systems</h3>
+              <p>
+                Messaging frameworks and product guides built to stay
+                current, so they don&apos;t go stale a quarter after launch.
+              </p>
+            </TiltCard>
+            <TiltCard>
+              <div className="num">04</div>
+              <h3>AI Enablement</h3>
+              <p>
+                Where AI genuinely speeds a marketing team up, and where it
+                quietly makes the work worse. Learned by building, not from
+                vendor decks.
+              </p>
+            </TiltCard>
+          </div>
+        </section>
+
+        <section className="chapter container" id="fit">
+          <div>
             <div>
               <div className="ch-tag">
-                <span className="idx">02 /</span> How I Operate
+                <span className="idx">03 /</span> Who This Is For
               </div>
               <h2 className="sec-title" data-reveal>
-                Endurance as an operating system.
+                Brands that have outgrown their positioning.
               </h2>
               <p className="body" data-reveal>
-                Four-year collegiate swim letterman, co-captain, and Ironman
-                finisher. The same discipline that gets you through a 140.6
-                shows up in how I run a marketing org: long horizon, daily reps,
-                no shortcuts. I lead like a player-coach &mdash; I know what the
-                work actually takes.
+                Small and mid-tier B2B2C and B2C companies; big enough to
+                have real complexity, lean enough that nobody owns product
+                marketing yet. Usually something specific sets it off: the
+                portfolio got wider, or the launch calendar outgrew the process
+                that used to handle it.
+              </p>
+              <p className="body" data-reveal>
+                Engagements are selective and mostly come by referral. If
+                there&apos;s a fit you&apos;ll know quickly, and if there
+                isn&apos;t, I&apos;ll tell you that just as quickly. Worth a
+                conversation?
               </p>
             </div>
           </div>
         </section>
 
-        <section className="chapter container" id="work">
-          <div className="ch-tag">
-            <span className="idx">03 /</span> What I Bring
-          </div>
-          <h2 className="sec-title" data-reveal>
-            Four disciplines, <b>one through-line:</b> connecting marketing
-            investment to revenue.
-          </h2>
-          <div className="cards">
-            <TiltCard>
-              <div className="num">01</div>
-              <h3>Leadership &amp; Scale</h3>
-              <p>
-                Built and led a 25-person marketing org spanning Insights,
-                Digital, Creative, Innovation, and Customer Marketing.
-              </p>
-            </TiltCard>
-            <TiltCard>
-              <div className="num">02</div>
-              <h3>P&amp;L Ownership</h3>
-              <p>
-                Portfolios from $20MM to $100MM+, full responsibility from Gross
-                Sales to EBIT.
-              </p>
-            </TiltCard>
-            <TiltCard>
-              <div className="num">03</div>
-              <h3>Data-Driven Marketing</h3>
-              <p>
-                Marketing Mix Modeling, attribution frameworks, KPI dashboards.
-                25% efficiency gains.
-              </p>
-            </TiltCard>
-            <TiltCard>
-              <div className="num">04</div>
-              <h3>Creative Excellence</h3>
-              <p>
-                Clio Award-winning campaigns. 3.95B impressions. 10-point brand
-                awareness lifts.
-              </p>
-            </TiltCard>
-          </div>
-        </section>
-
-        <section className="chapter container">
+        <section className="chapter container" id="impact">
           <div className="ch-tag">
             <span className="idx">04 /</span> The Impact
           </div>
+          <h2 className="sec-title" data-reveal>
+            Some of what it has produced.
+          </h2>
           <div className="res-grid">
             <div data-reveal="scale" data-delay="1">
               <CountUp value={3.95} suffix="B" />
               <div className="res-lbl">
-                Media impressions &mdash; #FlipTheTurf, 2&times; Clio winner
+                Media impressions: #FlipTheTurf, 2&times; Clio winner
               </div>
             </div>
             <div data-reveal="scale" data-delay="2">
               <CountUp value={8.2} suffix="%" />
               <div className="res-lbl">
-                Brand growth &mdash; 4&times; the category rate
+                Brand growth at 4&times; the category rate
               </div>
             </div>
             <div data-reveal="scale" data-delay="3">
@@ -191,9 +209,22 @@ export default function Home() {
 
         <section className="chapter container" id="exp">
           <div className="ch-tag">
-            <span className="idx">05 /</span> Where I&apos;ve Operated
+            <span className="idx">05 /</span> Where This Was Built
           </div>
           <div className="exp-item" data-reveal data-delay="1">
+            <span className="exp-yr">2026 &mdash; Present</span>
+            <div>
+              <div className="exp-co">Ashley Furniture Industries</div>
+              <div className="exp-role">VP, Product Marketing</div>
+              <p className="exp-desc">
+                Building the product marketing function from the ground up at
+                the world&apos;s largest home furnishings manufacturer: the
+                team, the standards, and the product content that everyone from
+                merchandising to creative works off of.
+              </p>
+            </div>
+          </div>
+          <div className="exp-item" data-reveal data-delay="2">
             <span className="exp-yr">2013 &mdash; 2024</span>
             <div>
               <div className="exp-co">Central Garden &amp; Pet</div>
@@ -205,7 +236,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="exp-item" data-reveal data-delay="2">
+          <div className="exp-item" data-reveal data-delay="3">
             <span className="exp-yr">2006 &mdash; 2013</span>
             <div>
               <div className="exp-co">Johnson &amp; Johnson</div>
@@ -216,7 +247,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="exp-item exp-item--last" data-reveal data-delay="3">
+          <div className="exp-item exp-item--last" data-reveal data-delay="4">
             <span className="exp-yr">1999 &mdash; 2004</span>
             <div>
               <div className="exp-co">Manhattan Associates</div>
@@ -240,10 +271,10 @@ export default function Home() {
             />
             <div className="contact-cta">
               <CalendlyButton className="btn">
-                Schedule 30 Min <span>&rarr;</span>
+                Start a conversation <span>&rarr;</span>
               </CalendlyButton>
               <a
-                className="link"
+                className="btn-ghost"
                 href="mailto:letstalk@kineticbrandpartners.com"
               >
                 letstalk@kineticbrandpartners.com

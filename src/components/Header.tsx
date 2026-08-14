@@ -27,7 +27,6 @@ export default function Header() {
         <ul className="kinetic-nav">
           <li><Link href="/about">About Me</Link></li>
           <li><Link href="/work">The Work</Link></li>
-          <li><Link href="/resume">Resume</Link></li>
           <li>
             <a
               href="https://linkedin.com/in/danhoeller"

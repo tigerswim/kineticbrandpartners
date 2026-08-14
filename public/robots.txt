@@ -11,3 +11,14 @@ Sitemap: https://kineticbrandpartners.com/sitemap.xml
 Disallow: /api/
 Disallow: /_next/
 Disallow: /private/
+
+# Unlinked example pages - shareable by direct link, kept out of search results
+Disallow: /sbd
+Disallow: /gc
+Disallow: /ups
+Disallow: /ws
+Disallow: /keh
+Disallow: /locumtenens
+Disallow: /finsync
+Disallow: /calendly
+Disallow: /landmark

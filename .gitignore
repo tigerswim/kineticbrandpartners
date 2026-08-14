@@ -63,3 +63,6 @@ next-env.d.ts
 
 # Local Netlify folder
 .netlify
+
+# Superpowers skill scratch artifacts
+.superpowers/

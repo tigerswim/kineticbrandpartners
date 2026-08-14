@@ -9,7 +9,6 @@ const ITEMS: Item[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Work", href: "/work" },
-  { label: "Resume", href: "/resume" },
 ];
 
 export default function KineticNav({ active }: { active: string }) {

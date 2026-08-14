@@ -10,9 +10,9 @@ import VideoFrame from "@/components/kinetic/VideoFrame";
 import CountUp from "@/components/kinetic/CountUp";
 
 export const metadata = {
-  title: "Work - Kinetic Brand Partners",
+  title: "Work | Kinetic Brand Partners",
   description:
-    "Award-winning marketing campaigns and creative work by Dan Hoeller",
+    "Selected brand and product marketing work \u2014 Clio-winning creative, insight-led product innovation, and campaigns that moved the business.",
 };
 
 export default function WorkPage() {
@@ -41,9 +41,9 @@ export default function WorkPage() {
           <div className="eyebrow">Selected Work</div>
           <SpringHeadline lead="Making an impact on the" emphasis="business." />
           <p className="body" style={{ marginTop: "2rem" }}>
-            From Clio-winning creative to data-driven digital campaigns &mdash; a
-            selection of marketing work that delivered measurable impact and
-            cultural resonance.
+            The work behind the thinking: Clio-winning creative, insight-led
+            product innovation, and campaigns that moved the business as well as
+            the culture.
           </p>
         </header>
 
@@ -65,8 +65,8 @@ export default function WorkPage() {
           <p className="body" data-reveal>
             <strong>The Approach:</strong> Partner with NFL star Von Miller on a
             deliberately provocative anti-turf campaign designed to get banned by
-            the league &mdash; turning the NFL&apos;s censorship into free media
-            and a grassroots movement.
+            the league, turning the NFL&apos;s censorship into free media and a
+            grassroots movement.
           </p>
           <div className="media-grid two" data-reveal>
             <VideoFrame
@@ -121,8 +121,8 @@ export default function WorkPage() {
           </p>
           <p className="body" data-reveal>
             <strong>The Insight:</strong> Millennial homeowners didn&apos;t
-            understand &mdash; and didn&apos;t want to commit to &mdash; the
-            traditional 4-step fertilizer program. The complexity was a barrier
+            understand the traditional 4-step fertilizer program, and
+            didn&apos;t want to commit to it. The complexity was a barrier
             to purchase.
           </p>
           <p className="body" data-reveal>
@@ -148,7 +148,7 @@ export default function WorkPage() {
             <div className="res-grid">
               <div>
                 <CountUp value={8.2} suffix="%" />
-                <div className="res-lbl">Brand growth &mdash; 4&times; the category rate</div>
+                <div className="res-lbl">Brand growth at 4&times; the category rate</div>
               </div>
               <div>
                 <CountUp plain="#1" />
@@ -180,7 +180,7 @@ export default function WorkPage() {
           <p className="body" data-reveal>
             <strong>The Approach:</strong> Two paths. Drive reach with
             &ldquo;Thanks, Mom,&rdquo; an Olympic campaign where athletes thanked
-            their mothers &mdash; so compelling that Debbie Phelps <em>asked</em>{" "}
+            their mothers. It was compelling enough that Debbie Phelps <em>asked</em>{" "}
             to participate. And reinforce the mother-baby bond through emotional
             print and digital activations.
           </p>
@@ -247,9 +247,9 @@ export default function WorkPage() {
             <SpringHeadline as="h2" lead="Let's create something" emphasis="amazing." />
             <div className="contact-cta">
               <CalendlyButton className="btn">
-                Get In Touch <span>&rarr;</span>
+                Start a conversation <span>&rarr;</span>
               </CalendlyButton>
-              <a className="link" href="mailto:letstalk@kineticbrandpartners.com">
+              <a className="btn-ghost" href="mailto:letstalk@kineticbrandpartners.com">
                 letstalk@kineticbrandpartners.com
               </a>
             </div>

@@ -23,9 +23,9 @@ const manrope = Manrope({
 const siteUrl = 'https://kineticbrandpartners.com'
 
 export const metadata: Metadata = {
-  title: 'Dan Hoeller | Fractional CMO & Marketing Leader | Atlanta, GA',
-  description: 'Fractional CMO and marketing leader with 15+ years building brands at Johnson & Johnson, Central Garden & Pet. Strategic marketing leadership for growth-stage companies. Atlanta-based.',
-  keywords: ['fractional CMO', 'fractional CMO Atlanta', 'marketing consultant', 'part-time CMO', 'outsourced CMO', 'marketing leadership', 'brand strategy', 'growth marketing'],
+  title: 'Kinetic Brand Partners | Brand & Product Marketing Strategy | Atlanta, GA',
+  description: 'Kinetic Brand Partners helps small and mid-tier consumer brands sharpen positioning, build product marketing, and apply AI where it earns its keep. Led by Dan Hoeller. Atlanta-based.',
+  keywords: ['brand strategy consultant', 'product marketing consultant', 'positioning and messaging', 'go-to-market strategy', 'marketing consultant Atlanta', 'AI enablement for marketing', 'consumer brand marketing', 'B2B2C marketing strategy'],
   authors: [{ name: 'Dan Hoeller' }],
   creator: 'Dan Hoeller',
   metadataBase: new URL(siteUrl),
@@ -37,21 +37,21 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: siteUrl,
     siteName: 'Kinetic Brand Partners',
-    title: 'Dan Hoeller | Fractional CMO & Marketing Leader',
-    description: 'Fractional CMO with 15+ years at J&J and Central Garden & Pet. Strategic marketing leadership for growth-stage companies without full-time overhead.',
+    title: 'Kinetic Brand Partners | Brand & Product Marketing Strategy',
+    description: 'Brand positioning, product marketing, messaging systems, and AI enablement for small and mid-tier consumer brands. Led by Dan Hoeller.',
     images: [
       {
         url: '/images/DJH-CGPT-Sketch.png',
         width: 300,
         height: 400,
-        alt: 'Dan Hoeller - Fractional CMO and Marketing Leader',
+        alt: 'Dan Hoeller - Principal, Kinetic Brand Partners',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dan Hoeller | Fractional CMO & Marketing Leader',
-    description: 'Fractional CMO with 15+ years at J&J and Central Garden & Pet. Strategic marketing leadership for growth-stage companies.',
+    title: 'Kinetic Brand Partners | Brand & Product Marketing Strategy',
+    description: 'Brand positioning, product marketing, messaging systems, and AI enablement for small and mid-tier consumer brands.',
     images: ['/images/DJH-CGPT-Sketch.png'],
   },
   robots: {
@@ -74,8 +74,8 @@ const jsonLd = {
       '@type': 'Person',
       '@id': `${siteUrl}/#person`,
       name: 'Dan Hoeller',
-      jobTitle: 'Fractional CMO',
-      description: 'Marketing leader with 15+ years building brands and driving growth at Fortune 500 companies.',
+      jobTitle: 'VP, Product Marketing',
+      description: 'Brand and product marketing leader. Principal of Kinetic Brand Partners and VP, Product Marketing at Ashley Furniture Industries.',
       url: siteUrl,
       image: `${siteUrl}/images/DJH-CGPT-Sketch.png`,
       sameAs: [
@@ -83,7 +83,7 @@ const jsonLd = {
       ],
       worksFor: {
         '@type': 'Organization',
-        name: 'Kinetic Brand Partners',
+        name: 'Ashley Furniture Industries',
       },
       alumniOf: [
         {
@@ -97,11 +97,12 @@ const jsonLd = {
       ],
       knowsAbout: [
         'Brand Strategy',
+        'Product Marketing',
+        'Positioning and Messaging',
+        'Go-to-Market Strategy',
+        'Consumer Insights',
+        'AI Enablement for Marketing',
         'Marketing Leadership',
-        'P&L Management',
-        'Digital Marketing',
-        'Team Building',
-        'Growth Marketing',
       ],
     },
     {
@@ -120,7 +121,7 @@ const jsonLd = {
         addressCountry: 'US',
       },
       areaServed: 'United States',
-      serviceType: ['Fractional CMO', 'Marketing Consulting', 'Brand Strategy'],
+      serviceType: ['Brand Strategy & Positioning', 'Product Marketing & Go-to-Market', 'Messaging & Content Systems', 'AI Enablement'],
     },
     {
       '@type': 'WebSite',
