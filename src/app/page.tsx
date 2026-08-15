@@ -37,8 +37,8 @@ export default function Home() {
           <SpringHeadline lead="Marketing in" emphasis="motion." />
           <p className="body" style={{ marginTop: "2rem" }}>
             Kinetic Brand Partners helps small and mid-tier consumer brands
-            get clear on what they stand for, then build the product marketing
-            muscle to say it the same way every time.
+            make sure the product story that makes its way to the
+            customer is the one they meant to tell.
           </p>
           <div
             style={{
@@ -75,21 +75,18 @@ export default function Home() {
                 <span className="idx">01 /</span> The Practice
               </div>
               <p className="ch-quote" data-reveal>
-                Good positioning is the thing your team reaches for when they
-                have to make a call without you in the room;{" "}
-                <span className="em">that&apos;s the whole test.</span>
+                Most brands don&apos;t have a strategy problem.{" "}
+                <span className="em">They have a translation problem.</span>
               </p>
               <p className="body" data-reveal style={{ marginTop: "1.6rem" }}>
-                Kinetic Brand Partners is a hands-on practice led by Dan
-                Hoeller. Most brands I meet don&apos;t have a strategy problem;
-                they have a translation problem. The product intent is clear at
-                the top, and somewhere between merchandising, creative, and the
-                shelf it goes soft.
+                This is a hands-on practice led by me, Dan Hoeller. What I get
+                hired to do is close the gap between the intention of the brand
+                and what a customer actually sees.
               </p>
               <p className="body" data-reveal>
-                Closing that gap is what I get hired for, and it happens in the
-                room with your team rather than in a deck handed over at the
-                end.
+                That usually starts with the brand foundation, and it runs
+                through product marketing and GTM planning, content built to
+                scale, and knowing where AI genuinely helps a marketing team.
               </p>
             </div>
             <FramedImage
@@ -109,44 +106,45 @@ export default function Home() {
             <span className="idx">02 /</span> What We Do
           </div>
           <h2 className="sec-title" data-reveal>
-            Four services that all come back to the same thing:{" "}
-            <b>keeping the product story intact</b> from the first brief to the
-            last touchpoint.
+            Four ways to close the gap, starting with{" "}
+            <b>what the brand actually stands for.</b>
           </h2>
           <div className="cards cards--services">
             <TiltCard className="pcard--lead">
               <div className="num">01</div>
-              <h3>Product Marketing &amp; GTM</h3>
+              <h3>Brand Strategy &amp; Positioning</h3>
               <p>
-                Standing up the function that connects merchandising and
-                product to creative and sales, with briefs and a launch rhythm
-                people actually follow. This is the work I&apos;m doing right
-                now at Ashley, at the largest scale it comes in.
+                What you stand for and who it&apos;s for, defined with a sharp
+                point of view that is differentiated from the competition.
+                Everything below this depends on getting it right; most of the
+                translation problems I see start here.
               </p>
             </TiltCard>
             <TiltCard>
               <div className="num">02</div>
-              <h3>Brand Strategy &amp; Positioning</h3>
+              <h3>Product Marketing &amp; GTM</h3>
               <p>
-                What you stand for and who it&apos;s for, defined sharply
-                enough that your team can act on it without checking first.
+                The function that carries the positioning into merchandising,
+                creative, and sales, with briefs and a launch rhythm people
+                actually follow.
               </p>
             </TiltCard>
             <TiltCard>
               <div className="num">03</div>
               <h3>Messaging &amp; Content Systems</h3>
               <p>
-                Messaging frameworks and product guides built to stay
-                current, so they don&apos;t go stale a quarter after launch.
+                Messaging frameworks and product guides as a steady source of truth
+                between teams, instead of drifting soon after launch.
               </p>
             </TiltCard>
-            <TiltCard>
+            <TiltCard className="pcard--wide">
               <div className="num">04</div>
               <h3>AI Enablement</h3>
               <p>
                 Where AI genuinely speeds a marketing team up, and where it
-                quietly makes the work worse. Learned by building, not from
-                vendor decks.
+                can easily make the work worse. I learned the difference by
+                building with it rather than sitting through vendor decks, so
+                the advice comes with the failures attached.
               </p>
             </TiltCard>
           </div>
@@ -159,14 +157,14 @@ export default function Home() {
                 <span className="idx">03 /</span> Who This Is For
               </div>
               <h2 className="sec-title" data-reveal>
-                Brands that have outgrown their positioning.
+                Brands where the gap has started to cost something.
               </h2>
               <p className="body" data-reveal>
-                Small and mid-tier B2B2C and B2C companies; big enough to
-                have real complexity, lean enough that nobody owns product
-                marketing yet. Usually something specific sets it off: the
-                portfolio got wider, or the launch calendar outgrew the process
-                that used to handle it.
+                Small and mid-tier B2B2C and B2C companies; big enough to have
+                real complexity, lean enough that the brand foundation was never
+                formalized. Usually something specific brings it to a
+                head: the portfolio got more complicated, growth has stalled, or the
+                launch calendar outgrew the process that used to handle it.
               </p>
               <p className="body" data-reveal>
                 Engagements are selective and mostly come by referral. If
@@ -183,7 +181,7 @@ export default function Home() {
             <span className="idx">04 /</span> The Impact
           </div>
           <h2 className="sec-title" data-reveal>
-            Some of what it has produced.
+            Some of what this approach has produced.
           </h2>
           <div className="res-grid">
             <div data-reveal="scale" data-delay="1">
@@ -209,53 +207,73 @@ export default function Home() {
 
         <section className="chapter container" id="exp">
           <div className="ch-tag">
-            <span className="idx">05 /</span> Where This Was Built
+            <span className="idx">05 /</span> Where I Learned This
           </div>
-          <div className="exp-item" data-reveal data-delay="1">
-            <span className="exp-yr">2026 &mdash; Present</span>
-            <div>
-              <div className="exp-co">Ashley Furniture Industries</div>
-              <div className="exp-role">VP, Product Marketing</div>
-              <p className="exp-desc">
-                Building the product marketing function from the ground up at
-                the world&apos;s largest home furnishings manufacturer: the
-                team, the standards, and the product content that everyone from
-                merchandising to creative works off of.
+          <h2 className="sec-title" data-reveal>
+            Twenty-five years of closing this gap.
+          </h2>
+          <div className="cred">
+            <div className="cred-item" data-reveal data-delay="1">
+              <div
+                className="cred-mark cred-mark--tall"
+                style={{
+                  WebkitMaskImage: "url(/logos/ashley-logo.svg)",
+                  maskImage: "url(/logos/ashley-logo.svg)",
+                }}
+                role="img"
+                aria-label="Ashley Furniture Industries"
+              />
+              <div className="cred-role">Product Marketing</div>
+              <p className="cred-desc">
+                Building the product marketing function from scratch at the
+                world&apos;s largest home furnishings manufacturer.
               </p>
             </div>
-          </div>
-          <div className="exp-item" data-reveal data-delay="2">
-            <span className="exp-yr">2013 &mdash; 2024</span>
-            <div>
-              <div className="exp-co">Central Garden &amp; Pet</div>
-              <div className="exp-role">SVP Marketing · 11 years</div>
-              <p className="exp-desc">
-                Led marketing for the $1.5B Garden segment. Built and managed a
-                25-person team across brand development and marketing plans for
-                a multi-brand portfolio.
+            <div className="cred-item" data-reveal data-delay="2">
+              <div
+                className="cred-mark"
+                style={{
+                  WebkitMaskImage: "url(/logos/central-garden-pet.svg)",
+                  maskImage: "url(/logos/central-garden-pet.svg)",
+                }}
+                role="img"
+                aria-label="Central Garden &amp; Pet"
+              />
+              <div className="cred-role">Brand Marketing</div>
+              <p className="cred-desc">
+                Multi-brand portfolio inside a $1.5B lawn and garden consumer
+                segment.
               </p>
             </div>
-          </div>
-          <div className="exp-item" data-reveal data-delay="3">
-            <span className="exp-yr">2006 &mdash; 2013</span>
-            <div>
-              <div className="exp-co">Johnson &amp; Johnson</div>
-              <div className="exp-role">Brand Management · 7 years</div>
-              <p className="exp-desc">
-                Consumer and Medical Device divisions. Multiple brands, $80MM+
-                portfolio responsibility, award-winning campaigns.
+            <div className="cred-item" data-reveal data-delay="3">
+              <div
+                className="cred-mark"
+                style={{
+                  WebkitMaskImage: "url(/logos/johnson-and-johnson.svg)",
+                  maskImage: "url(/logos/johnson-and-johnson.svg)",
+                }}
+                role="img"
+                aria-label="Johnson &amp; Johnson"
+              />
+              <div className="cred-role">Brand Management</div>
+              <p className="cred-desc">
+                Consumer and Medical Device brands, P&amp;L ownership, campaigns
+                that grew revenue and share.
               </p>
             </div>
-          </div>
-          <div className="exp-item exp-item--last" data-reveal data-delay="4">
-            <span className="exp-yr">1999 &mdash; 2004</span>
-            <div>
-              <div className="exp-co">Manhattan Associates</div>
-              <div className="exp-role">Enterprise Tech · 5 years</div>
-              <p className="exp-desc">
-                Supply chain software implementations for Fortune 500 clients.
-                Built a foundation in technology, complex B2B sales cycles, and
-                operational excellence.
+            <div className="cred-item" data-reveal data-delay="4">
+              <div
+                className="cred-mark"
+                style={{
+                  WebkitMaskImage: "url(/logos/manhattan-associates.svg)",
+                  maskImage: "url(/logos/manhattan-associates.svg)",
+                }}
+                role="img"
+                aria-label="Manhattan Associates"
+              />
+              <div className="cred-role">Enterprise Technology</div>
+              <p className="cred-desc">
+                Supply chain software implementations at Fortune 500 clients across the US and in the UK.
               </p>
             </div>
           </div>

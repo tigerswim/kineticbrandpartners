@@ -66,3 +66,6 @@ next-env.d.ts
 
 # Superpowers skill scratch artifacts
 .superpowers/
+
+# Logo download leftovers
+public/logos/*.zip
