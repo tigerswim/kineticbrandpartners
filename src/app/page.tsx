@@ -1,308 +1,227 @@
-import "@/app/kinetic.css";
+import "@/app/site.css";
+import Image from "next/image";
+import Link from "next/link";
+import { preload } from "react-dom";
 import CalendlyButton from "@/components/CalendlyButton";
-import ScrollReveal from "@/components/ScrollReveal";
-import KineticNav from "@/components/kinetic/KineticNav";
-import KineticFooter from "@/components/kinetic/KineticFooter";
-import ParticleField from "@/components/kinetic/ParticleField";
-import SpringHeadline from "@/components/kinetic/SpringHeadline";
-import TiltCard from "@/components/kinetic/TiltCard";
-import FramedImage from "@/components/kinetic/FramedImage";
-import CountUp from "@/components/kinetic/CountUp";
+import Contact from "@/components/site/Contact";
+import HeroLoop from "@/components/site/HeroLoop";
+import Nav from "@/components/site/Nav";
 
 export default function Home() {
-  return (
-    <div className="kinetic">
-      <div className="grain" aria-hidden />
-      <div id="kscrim" aria-hidden />
-      <ParticleField scope="page" />
-      <ScrollReveal />
-      <KineticNav active="/" />
+  // The hero loop's poster is the largest thing on the first screen.
+  preload("/videos/hero-loop-poster.webp", { as: "image", fetchPriority: "high" });
 
+  return (
+    <div className="site">
+      <Nav active="/" />
       <main>
-        <header
-          className="hero container"
-          style={{
-            minHeight: "100vh",
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "center",
-            paddingTop: "6rem",
-            position: "relative",
-            zIndex: 3,
-          }}
-        >
-          <span className="eyebrow">
-            Brand &amp; Product Marketing Strategy · Atlanta, GA
-          </span>
-          <SpringHeadline lead="Marketing in" emphasis="motion." />
-          <p className="body" style={{ marginTop: "2rem" }}>
-            Kinetic Brand Partners helps small and mid-tier consumer brands
-            make sure the product story that makes its way to the
-            customer is the one they meant to tell.
-          </p>
-          <div
-            style={{
-              display: "flex",
-              gap: "1.4rem",
-              alignItems: "center",
-              marginTop: "2.4rem",
-              flexWrap: "wrap",
-            }}
-          >
-            <CalendlyButton className="btn">
-              Start a conversation <span>&rarr;</span>
-            </CalendlyButton>
-            <a className="btn-ghost" href="/work">
-              See the work
-            </a>
-            <a
-              className="btn-ghost"
-              href="mailto:letstalk@kineticbrandpartners.com"
-            >
-              letstalk@kineticbrandpartners.com
-            </a>
+        <header className="hero wrap">
+          <h1>
+            Your brand story is getting <span className="slip">lost</span> on
+            the way to the customer.
+          </h1>
+          <div className="hero-foot">
+            <p className="lede">
+              I help small and mid-tier consumer brands sharpen their
+              positioning and carry it through to launches, content and sales.
+            </p>
+            <div className="hero-act">
+              <CalendlyButton className="btn">Book a 30-minute call</CalendlyButton>
+              <p className="soft">
+                Tell me where the story breaks down. If I&rsquo;m not the right
+                fit, I&rsquo;ll say so.
+              </p>
+            </div>
           </div>
         </header>
 
-        <section
-          className="chapter container"
-          id="practice"
-          style={{ overflow: "hidden" }}
-        >
-          <div className="portrait-grid">
-            <div className="portrait-inner">
-              <div className="ch-tag">
-                <span className="idx">01 /</span> The Practice
-              </div>
-              <p className="ch-quote" data-reveal>
-                Most brands don&apos;t have a strategy problem.{" "}
-                <span className="em">They have a translation problem.</span>
-              </p>
-              <p className="body" data-reveal style={{ marginTop: "1.6rem" }}>
-                This is a hands-on practice led by me, Dan Hoeller. What I get
-                hired to do is close the gap between the intention of the brand
-                and what a customer actually sees.
-              </p>
-              <p className="body" data-reveal>
-                That usually starts with the brand foundation, and it runs
-                through product marketing and GTM planning, content built to
-                scale, and knowing where AI genuinely helps a marketing team.
-              </p>
-            </div>
-            <FramedImage
+        <HeroLoop />
+
+        <section className="section wrap problem">
+          <div>
+            <h2>Most brands know what they stand for. Few have it written down.</h2>
+            <p className="lede">
+              So merchandising, creative and sales each tell their own version.
+            </p>
+            <p>
+              I get it on paper, then carry it through product marketing,
+              launches and content until what the customer sees is what you
+              meant. You work with me directly.
+            </p>
+          </div>
+          <figure className="portrait">
+            <Image
               src="/images/DJH-CGPT-Sketch.webp"
-              alt="Dan Hoeller"
+              alt="Illustrated portrait of Dan Hoeller"
               width={533}
               height={800}
-              ratio="2/3"
-              parallax
-              className="portrait-frame"
             />
+            <figcaption>Dan Hoeller, Principal</figcaption>
+          </figure>
+        </section>
+
+        <section className="gap" aria-label="An example of closing the gap">
+          <div className="wrap">
+            <dl>
+              <div>
+                <dt>What the category sold</dt>
+                <dd>A 4-step fertilizer program.</dd>
+              </div>
+              <div>
+                <dt>What Millennial homeowners heard</dt>
+                <dd>Too complicated.</dd>
+              </div>
+              <div>
+                <dt>What we launched</dt>
+                <dd>Once&nbsp;a&nbsp;season. Done.</dd>
+              </div>
+            </dl>
+            <p>
+              That became Pennington Full Season, and it won distribution at
+              Walmart. <Link href="/work#fullseason">See how it came together</Link>
+            </p>
           </div>
         </section>
 
-        <section className="chapter container" id="services">
-          <div className="ch-tag">
-            <span className="idx">02 /</span> What We Do
+        <section className="section wrap fit">
+          <h2>People usually call when</h2>
+          <div>
+            <ul>
+              <li>The portfolio got more complicated.</li>
+              <li>Growth has stalled.</li>
+              <li>The launch calendar outgrew the process that used to handle it.</li>
+            </ul>
+            <p>
+              I work with small and mid-tier B2C and B2B2C companies: big
+              enough to have real complexity, lean enough that the brand
+              foundation was never formalized. I take on a few clients at a time, mostly by referral.
+            </p>
           </div>
-          <h2 className="sec-title" data-reveal>
-            Four ways to close the gap, starting with{" "}
-            <b>what the brand actually stands for.</b>
-          </h2>
-          <div className="cards cards--services">
-            <TiltCard className="pcard--lead">
-              <div className="num">01</div>
-              <h3>Brand Strategy &amp; Positioning</h3>
+        </section>
+
+        <section className="services wrap" id="services">
+          <h2>Four ways I can help</h2>
+          <div className="rows">
+            <div>
+              <h3>Brand strategy and positioning</h3>
               <p>
-                What you stand for and who it&apos;s for, defined with a sharp
-                point of view that is differentiated from the competition.
-                Everything below this depends on getting it right; most of the
-                translation problems I see start here.
+                What you stand for, who it&rsquo;s for and why you over the
+                competition, written down with a sharp point of view.
               </p>
-            </TiltCard>
-            <TiltCard>
-              <div className="num">02</div>
-              <h3>Product Marketing &amp; GTM</h3>
+            </div>
+            <div>
+              <h3>Product marketing and go-to-market</h3>
               <p>
                 The function that carries the positioning into merchandising,
-                creative, and sales, with briefs and a launch rhythm people
+                creative and sales, with briefs and a launch rhythm people
                 actually follow.
               </p>
-            </TiltCard>
-            <TiltCard>
-              <div className="num">03</div>
-              <h3>Messaging &amp; Content Systems</h3>
-              <p>
-                Messaging frameworks and product guides as a steady source of truth
-                between teams, instead of drifting soon after launch.
-              </p>
-            </TiltCard>
-            <TiltCard className="pcard--wide">
-              <div className="num">04</div>
-              <h3>AI Enablement</h3>
-              <p>
-                Where AI genuinely speeds a marketing team up, and where it
-                can easily make the work worse. I learned the difference by
-                building with it rather than sitting through vendor decks, so
-                the advice comes with the failures attached.
-              </p>
-            </TiltCard>
-          </div>
-        </section>
-
-        <section className="chapter container" id="fit">
-          <div>
+            </div>
             <div>
-              <div className="ch-tag">
-                <span className="idx">03 /</span> Who This Is For
-              </div>
-              <h2 className="sec-title" data-reveal>
-                Brands where the gap has started to cost something.
-              </h2>
-              <p className="body" data-reveal>
-                Small and mid-tier B2B2C and B2C companies; big enough to have
-                real complexity, lean enough that the brand foundation was never
-                formalized. Usually something specific brings it to a
-                head: the portfolio got more complicated, growth has stalled, or the
-                launch calendar outgrew the process that used to handle it.
+              <h3>Messaging and content systems</h3>
+              <p>
+                Messaging frameworks and product guides that keep every team
+                on the same story, well past launch day.
               </p>
-              <p className="body" data-reveal>
-                Engagements are selective and mostly come by referral. If
-                there&apos;s a fit you&apos;ll know quickly, and if there
-                isn&apos;t, I&apos;ll tell you that just as quickly. Worth a
-                conversation?
+            </div>
+            <div>
+              <h3>AI enablement</h3>
+              <p>
+                Where AI speeds a marketing team up, and where it makes the work worse. I learned the difference by building with it, so the advice comes with the failures attached.
               </p>
             </div>
           </div>
         </section>
 
-        <section className="chapter container" id="impact">
-          <div className="ch-tag">
-            <span className="idx">04 /</span> The Impact
+        <section className="picks wrap" id="work">
+          <h2>We made an ad to get banned.</h2>
+          <p>
+            It worked. This is from my time at Central Garden &amp; Pet, and the thinking scales down nicely. The Von Miller budget is optional.
+          </p>
+          <div className="pick-grid">
+            <article>
+              <Link href="/work#ftt" aria-label="Read the FlipTheTurf case">
+                <picture>
+                  <source srcSet="/videos/FTT-banned-ad-poster.webp 640w, /videos/FTT-banned-ad-poster-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" type="image/webp" />
+                  <Image
+                    src="/videos/FTT-banned-ad-poster.jpg"
+                    alt="Von Miller at a microphone in the banned Pennington ad"
+                    width={1920}
+                    height={1080}
+                  />
+                </picture>
+              </Link>
+              <h3>
+                <Link href="/work#ftt">#FlipTheTurf</Link>
+              </h3>
+              <p>
+                Pennington grass seed took on artificial turf: 3.95 billion
+                media impressions, more than 31,000 petition signatures and two
+                Clio Sports Awards.
+              </p>
+            </article>
+            <article>
+              <Link href="/work#fullseason" aria-label="Read the Pennington Full Season case">
+                <picture>
+                  <source srcSet="/images/pennington-lineup-800.webp 800w, /images/pennington-lineup.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" type="image/webp" />
+                  <Image
+                    src="/images/pennington-lineup.webp"
+                    alt="The Pennington product lineup on a lawn"
+                    width={1280}
+                    height={840}
+                  />
+                </picture>
+              </Link>
+              <h3>
+                <Link href="/work#fullseason">Pennington Full Season</Link>
+              </h3>
+              <p>
+                One application instead of four. The brand grew 8.2%, four
+                times the category rate.
+              </p>
+            </article>
           </div>
-          <h2 className="sec-title" data-reveal>
-            Some of what this approach has produced.
-          </h2>
-          <div className="res-grid">
-            <div data-reveal="scale" data-delay="1">
-              <CountUp value={3.95} suffix="B" />
-              <div className="res-lbl">
-                Media impressions: #FlipTheTurf, 2&times; Clio winner
+        </section>
+
+        <section className="career" id="experience">
+          <div className="wrap">
+            <h2>Where I learned this</h2>
+            <div className="rows">
+              <div>
+                <h3>Ashley Furniture Industries</h3>
+                <p>
+                  Building the product marketing function from scratch at the
+                  world&rsquo;s largest home furnishings manufacturer.
+                </p>
               </div>
-            </div>
-            <div data-reveal="scale" data-delay="2">
-              <CountUp value={8.2} suffix="%" />
-              <div className="res-lbl">
-                Brand growth at 4&times; the category rate
+              <div>
+                <h3>Central Garden &amp; Pet</h3>
+                <p>
+                  Brand marketing for a multi-brand portfolio inside a $1.5B
+                  lawn and garden segment.
+                </p>
               </div>
-            </div>
-            <div data-reveal="scale" data-delay="3">
-              <CountUp plain="+25%" />
-              <div className="res-lbl">
-                Marketing efficiency via MMM &amp; attribution
+              <div>
+                <h3>Johnson &amp; Johnson</h3>
+                <p>
+                  Brand management across consumer and medical device brands,
+                  with P&amp;L ownership and campaigns that grew revenue and
+                  share.
+                </p>
+              </div>
+              <div>
+                <h3>Manhattan Associates</h3>
+                <p>
+                  Supply chain software implementations for Fortune 500 clients
+                  across the US and in the UK.
+                </p>
               </div>
             </div>
           </div>
         </section>
 
-        <section className="chapter container" id="exp">
-          <div className="ch-tag">
-            <span className="idx">05 /</span> Where I Learned This
-          </div>
-          <h2 className="sec-title" data-reveal>
-            Twenty-five years of closing this gap.
-          </h2>
-          <div className="cred">
-            <div className="cred-item" data-reveal data-delay="1">
-              <div
-                className="cred-mark cred-mark--tall"
-                style={{
-                  WebkitMaskImage: "url(/logos/ashley-logo.svg)",
-                  maskImage: "url(/logos/ashley-logo.svg)",
-                }}
-                role="img"
-                aria-label="Ashley Furniture Industries"
-              />
-              <div className="cred-role">Product Marketing</div>
-              <p className="cred-desc">
-                Building the product marketing function from scratch at the
-                world&apos;s largest home furnishings manufacturer.
-              </p>
-            </div>
-            <div className="cred-item" data-reveal data-delay="2">
-              <div
-                className="cred-mark"
-                style={{
-                  WebkitMaskImage: "url(/logos/central-garden-pet.svg)",
-                  maskImage: "url(/logos/central-garden-pet.svg)",
-                }}
-                role="img"
-                aria-label="Central Garden &amp; Pet"
-              />
-              <div className="cred-role">Brand Marketing</div>
-              <p className="cred-desc">
-                Multi-brand portfolio inside a $1.5B lawn and garden consumer
-                segment.
-              </p>
-            </div>
-            <div className="cred-item" data-reveal data-delay="3">
-              <div
-                className="cred-mark"
-                style={{
-                  WebkitMaskImage: "url(/logos/johnson-and-johnson.svg)",
-                  maskImage: "url(/logos/johnson-and-johnson.svg)",
-                }}
-                role="img"
-                aria-label="Johnson &amp; Johnson"
-              />
-              <div className="cred-role">Brand Management</div>
-              <p className="cred-desc">
-                Consumer and Medical Device brands, P&amp;L ownership, campaigns
-                that grew revenue and share.
-              </p>
-            </div>
-            <div className="cred-item" data-reveal data-delay="4">
-              <div
-                className="cred-mark"
-                style={{
-                  WebkitMaskImage: "url(/logos/manhattan-associates.svg)",
-                  maskImage: "url(/logos/manhattan-associates.svg)",
-                }}
-                role="img"
-                aria-label="Manhattan Associates"
-              />
-              <div className="cred-role">Enterprise Technology</div>
-              <p className="cred-desc">
-                Supply chain software implementations at Fortune 500 clients across the US and in the UK.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section className="contact" id="contact">
-          <div className="halo" aria-hidden />
-          <div className="container">
-            <SpringHeadline
-              as="h2"
-              lead="Let's set things"
-              emphasis="in motion."
-            />
-            <div className="contact-cta">
-              <CalendlyButton className="btn">
-                Start a conversation <span>&rarr;</span>
-              </CalendlyButton>
-              <a
-                className="btn-ghost"
-                href="mailto:letstalk@kineticbrandpartners.com"
-              >
-                letstalk@kineticbrandpartners.com
-              </a>
-            </div>
-          </div>
-        </section>
+        <Contact title="Where does your story break down?" />
       </main>
-
-      <KineticFooter />
     </div>
   );
 }

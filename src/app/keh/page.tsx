@@ -3,9 +3,11 @@
 // Golden Thread: No Job Too Small
 // Primary: #F05023 (KEH orange) | Secondary: #2D3F45 (KEH charcoal)
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "KEH Camera | Dan Hoeller",

@@ -4,10 +4,12 @@
 // Colors: #07081b (dark indigo), #00f092 (bright green), #006554 (GC teal)
 // Font: aktiv-grotesk
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import GCMobileMenu from "@/components/GCMobileMenu";
 import CalendlyButton from "@/components/CalendlyButton";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "GameChanger | Dan Hoeller",

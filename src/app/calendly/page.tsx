@@ -3,10 +3,12 @@
 // Golden Thread: Curiosity-Driven Learner
 // Primary: #006BFF (Calendly Blue) | Secondary: #004796 (Congress Blue) | Accent: #0AE8F0 (Turquoise)
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import CalendlyMobileMenu from "@/components/CalendlyMobileMenu";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "Calendly | Dan Hoeller",

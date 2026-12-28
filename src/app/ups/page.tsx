@@ -3,9 +3,11 @@
 // Golden thread: Brand-to-Business Translator
 // UPS brown #351C15, UPS gold #FFB500, Roboto
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "UPS | Dan Hoeller",

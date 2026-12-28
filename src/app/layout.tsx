@@ -1,23 +1,30 @@
 // app/layout.tsx
-import '@/app/globals.css'
 import type { Metadata } from 'next'
 import Script from 'next/script'
-import { Bricolage_Grotesque, Manrope } from 'next/font/google'
-import fs from 'fs'
-import path from 'path'
+import { Besley, Lato } from 'next/font/google'
 
-const bricolage = Bricolage_Grotesque({
+const besley = Besley({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-display-var',
-  weight: ['400', '500', '600', '700', '800'],
+  weight: ['600'],
 })
 
-const manrope = Manrope({
+const lato = Lato({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-text-var',
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '700'],
+})
+
+// Used for a single <em>, so it loads on demand instead of being preloaded.
+const latoItalic = Lato({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-text-italic-var',
+  weight: ['400'],
+  style: ['italic'],
+  preload: false,
 })
 
 const siteUrl = 'https://kineticbrandpartners.com'
@@ -135,37 +142,17 @@ const jsonLd = {
   ],
 }
 
-const criticalCss = fs.readFileSync(
-  path.join(process.cwd(), 'src/app/critical.css'),
-  'utf8'
-)
-
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${manrope.variable}`}>
+    <html lang="en" className={`${besley.variable} ${lato.variable} ${latoItalic.variable}`}>
       <head>
-        {/* Inline critical CSS to eliminate render-blocking chunk requests */}
-        <style dangerouslySetInnerHTML={{ __html: criticalCss }} />
-
         {/* Viewport and performance meta tags */}
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <meta httpEquiv="x-ua-compatible" content="ie=edge" />
-
-        {/* Preload actual LCP element - logo is first image in DOM (fixed header) */}
-        <link rel="preload" as="image" href="/logos/kinetic-brand-partners.webp" type="image/webp" />
-        {/* Also preload hero headshot for fast above-fold rendering */}
-        <link
-          rel="preload"
-          as="image"
-          href="/images/DJH-CGPT-Sketch.webp"
-          type="image/webp"
-          imageSrcSet="/images/DJH-CGPT-Sketch-mobile.webp 320w, /images/DJH-CGPT-Sketch-medium.webp 280w, /images/DJH-CGPT-Sketch.webp 533w"
-          imageSizes="(max-width: 640px) 85vw, (max-width: 968px) 280px, 400px"
-        />
 
         {/* Resource hints for external services */}
         <link rel="preconnect" href="https://www.googletagmanager.com" />

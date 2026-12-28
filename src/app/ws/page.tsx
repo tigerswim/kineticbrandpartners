@@ -3,10 +3,12 @@
 // Golden Thread: Brand-to-Business Translator
 // Colors: Primary #CE2027, Secondary #1A1A1A, Accent #8B6F3E
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import WSMobileMenu from "@/components/WSMobileMenu";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "Wayne-Sanderson Farms | Dan Hoeller",

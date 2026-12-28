@@ -1,263 +1,178 @@
-import "@/app/kinetic.css";
+import "@/app/site.css";
 import Image from "next/image";
-import CalendlyButton from "@/components/CalendlyButton";
-import ScrollReveal from "@/components/ScrollReveal";
-import KineticNav from "@/components/kinetic/KineticNav";
-import KineticFooter from "@/components/kinetic/KineticFooter";
-import ParticleField from "@/components/kinetic/ParticleField";
-import SpringHeadline from "@/components/kinetic/SpringHeadline";
-import VideoFrame from "@/components/kinetic/VideoFrame";
-import CountUp from "@/components/kinetic/CountUp";
+import Contact from "@/components/site/Contact";
+import Nav from "@/components/site/Nav";
+import VideoFrame from "@/components/site/VideoFrame";
 
 export const metadata = {
+  alternates: { canonical: "/work" },
   title: "Work | Kinetic Brand Partners",
   description:
-    "Selected brand and product marketing work \u2014 Clio-winning creative, insight-led product innovation, and campaigns that moved the business.",
+    "Selected brand and product marketing work by Dan Hoeller: Clio-winning creative, insight-led product innovation, and what a smaller brand can borrow from each.",
 };
+
+function Outcome({ results, borrow }: { results: [string, string][]; borrow: string }) {
+  return (
+    <div className="outcome">
+      <dl>
+        {results.map(([value, label]) => (
+          <div key={label}>
+            <dt>{value}</dt>
+            <dd>{label}</dd>
+          </div>
+        ))}
+      </dl>
+      <aside className="borrow">
+        <h3>What a smaller brand can borrow</h3>
+        <p>{borrow}</p>
+      </aside>
+    </div>
+  );
+}
 
 export default function WorkPage() {
   return (
-    <div className="kinetic">
-      <div className="grain" aria-hidden />
-      <div id="kscrim" aria-hidden />
-      <ParticleField scope="hero" />
-      <ScrollReveal />
-      <KineticNav active="/work" />
-
+    <div className="site">
+      <Nav active="/work" />
       <main>
-        <header
-          className="hero container"
-          style={{
-            minHeight: "58vh",
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "center",
-            paddingTop: "8rem",
-            paddingBottom: "3rem",
-            position: "relative",
-            zIndex: 3,
-          }}
-        >
-          <div className="eyebrow">Selected Work</div>
-          <SpringHeadline lead="Making an impact on the" emphasis="business." />
-          <p className="body" style={{ marginTop: "2rem" }}>
-            The work behind the thinking: Clio-winning creative, insight-led
-            product innovation, and campaigns that moved the business as well as
-            the culture.
+        <header className="page-head wrap">
+          <h1>Big-brand work, and what a smaller brand can take from it.</h1>
+          <p className="lede">
+            These campaigns and products come from my in-house roles at Central
+            Garden &amp; Pet and Johnson &amp; Johnson. The budgets were bigger
+            than yours. The problems probably weren&rsquo;t.
           </p>
         </header>
 
-        {/* 01 #FlipTheTurf */}
-        <section className="chapter container" id="ftt">
-          <div className="ch-tag">
-            <span className="idx">01 /</span> Central Garden &amp; Pet · Pennington Grass Seed
-          </div>
-          <h2 className="case-title" data-reveal>#FlipTheTurf</h2>
-          <p className="case-meta" data-reveal>
-            Provocative sports campaign · 2&times; Clio Sports Award winner
+        <section className="case wrap" id="ftt">
+          <h2>#FlipTheTurf</h2>
+          <p className="case-meta">
+            Pennington Grass Seed, in-house at Central Garden &amp; Pet
           </p>
-          <p className="body" data-reveal>
-            <strong>The Challenge:</strong> Grass seed is the ultimate
-            low-involvement purchase. Yet artificial turf was driving a surge in
-            player injuries, and Pennington had no natural platform to enter the
-            national sports conversation.
-          </p>
-          <p className="body" data-reveal>
-            <strong>The Approach:</strong> Partner with NFL star Von Miller on a
-            deliberately provocative anti-turf campaign designed to get banned by
-            the league, turning the NFL&apos;s censorship into free media and a
-            grassroots movement.
-          </p>
-          <div className="media-grid two" data-reveal>
-            <VideoFrame
-              src="/videos/FTT-banned-ad.mp4"
-              poster="/videos/FTT-banned-ad-poster.jpg"
-              label="Banned Ad"
-            />
-            <VideoFrame
-              src="/videos/FTT-summary-video.mp4"
-              poster="/videos/FTT-summary-video-poster.jpg"
-              label="Campaign Summary"
-            />
-          </div>
-          <div className="case-slide" data-reveal>
-            <Image
-              src="/videos/FTT-summary-slide.webp"
-              alt="FlipTheTurf campaign results summary"
-              width={640}
-              height={454}
-              style={{ width: "100%", height: "auto", display: "block" }}
-            />
-          </div>
-          <div className="results" data-reveal>
-            <div className="results-title">The Impact</div>
-            <div className="res-grid">
-              <div>
-                <CountUp value={3.95} suffix="B" />
-                <div className="res-lbl">Media impressions</div>
-              </div>
-              <div>
-                <CountUp value={31} suffix="K+" />
-                <div className="res-lbl">Petition signatures</div>
-              </div>
-              <div>
-                <CountUp plain="2×" />
-                <div className="res-lbl">Clio Award winner</div>
-              </div>
+          <div className="story">
+            <div>
+              <h3>The challenge</h3>
+              <p>
+                Grass seed is the ultimate low-involvement purchase; nobody talks about it. But players, fans and the NFLPA were all talking about injuries on artificial turf. Pennington needed a way into that conversation.
+              </p>
+            </div>
+            <div>
+              <h3>The approach</h3>
+              <p>
+                Partner with NFL star Von Miller on an anti-turf ad designed to
+                get banned, then turn the ban into free media and
+                a grassroots movement.
+              </p>
             </div>
           </div>
-        </section>
-
-        {/* 02 Full Season */}
-        <section className="chapter container" id="fullseason">
-          <div className="ch-tag">
-            <span className="idx">02 /</span> Central Garden &amp; Pet · Product Innovation
-          </div>
-          <h2 className="case-title" data-reveal>
-            Pennington Full Season Fertilizer
-          </h2>
-          <p className="case-meta" data-reveal>
-            Insight-led product innovation &amp; GTM
-          </p>
-          <p className="body" data-reveal>
-            <strong>The Insight:</strong> Millennial homeowners didn&apos;t
-            understand the traditional 4-step fertilizer program, and
-            didn&apos;t want to commit to it. The complexity was a barrier
-            to purchase.
-          </p>
-          <p className="body" data-reveal>
-            <strong>The Approach:</strong> Defined and developed Full Season, a
-            one-application-per-season fertilizer. Led cross-functional
-            development and GTM, won Walmart distribution; their data showed it
-            indexed higher with Millennials than the competition.
-          </p>
-          <div className="media-grid two" data-reveal>
-            <VideoFrame
-              src="/videos/GFANA_Hero30_MP4.mp4"
-              poster="/videos/GFANA_Hero30_MP4-poster.jpg"
-              label="Brand Campaign :30"
-            />
-            <VideoFrame
-              src="/videos/GFANA_FERT15.mp4"
-              poster="/videos/GFANA_FERT15-poster.jpg"
-              label="Full Season :15"
-            />
-          </div>
-          <div className="results" data-reveal>
-            <div className="results-title">The Impact</div>
-            <div className="res-grid">
-              <div>
-                <CountUp value={8.2} suffix="%" />
-                <div className="res-lbl">Brand growth at 4&times; the category rate</div>
-              </div>
-              <div>
-                <CountUp plain="#1" />
-                <div className="res-lbl">
-                  Millennial appeal vs. competition (Walmart data)
-                </div>
-              </div>
-              <div>
-                <CountUp plain="Multi-SKU" />
-                <div className="res-lbl">Platform expansion enabled</div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 03 Johnson's Baby */}
-        <section className="chapter container" id="jnj">
-          <div className="ch-tag">
-            <span className="idx">03 /</span> Johnson &amp; Johnson · Baby Care
-          </div>
-          <h2 className="case-title" data-reveal>Johnson&apos;s Baby</h2>
-          <p className="case-meta" data-reveal>
-            Emotional brand equity at Olympic scale
-          </p>
-          <p className="body" data-reveal>
-            <strong>The Challenge:</strong> In a commoditized baby-care aisle,
-            Johnson&apos;s Baby needed to reinforce its emotional equity.
-          </p>
-          <p className="body" data-reveal>
-            <strong>The Approach:</strong> Two paths. Drive reach with
-            &ldquo;Thanks, Mom,&rdquo; an Olympic campaign where athletes thanked
-            their mothers. It was compelling enough that Debbie Phelps <em>asked</em>{" "}
-            to participate. And reinforce the mother-baby bond through emotional
-            print and digital activations.
-          </p>
-          <div className="jnj-row" data-reveal>
-            <div className="jnj-tm">
-              <VideoFrame
-                src="/videos/Thanks-Mom-Cullen.2.mp4#t=4"
-                poster="/videos/Thanks-Mom-Cullen-poster.jpg"
-                label="Thanks Mom — Cullen"
-                ratio="auto"
-              />
-              <VideoFrame
-                src="/videos/Thanks-Mom-Debbie.mp4"
-                poster="/videos/Thanks-Mom-Debbie-poster.jpg"
-                label="Thanks Mom — Debbie"
-                ratio="auto"
-              />
-            </div>
-            <div className="jnj-tall">
-              <div className="cap">Gold Shampoo</div>
-              <div className="imgwrap">
+          <div className="media">
+            <VideoFrame src="/videos/FTT-banned-ad.mp4" poster="/videos/FTT-banned-ad-poster-1280.webp" label="The banned ad" />
+            <VideoFrame src="/videos/FTT-summary-video.mp4" poster="/videos/FTT-summary-video-poster-1280.webp" label="Campaign summary" />
+            <figure className="full">
+              <picture>
+                <source srcSet="/images/flip-the-turf-summary-900.webp 900w, /images/flip-the-turf-summary-1200.webp 1200w, /images/flip-the-turf-summary.webp 1800w" sizes="(max-width: 1400px) 92vw, 1312px" type="image/webp" />
                 <Image
-                  src="/images/Gold-shampoo.webp"
-                  alt="Johnson's Baby Gold Shampoo campaign"
-                  width={400}
-                  height={534}
+                  src="/images/flip-the-turf-summary.webp"
+                  alt="Campaign board for The Banned Ad: 3.95 billion media impressions, 31,256 petition signatures, and the Buffalo Bills switching to natural grass"
+                  width={1800}
+                  height={1277}
                 />
-              </div>
-            </div>
-            <div className="jnj-tall">
-              <div className="cap">Pink Lotion</div>
-              <div className="imgwrap">
-                <Image
-                  src="/images/Pink-lotion.webp"
-                  alt="Johnson's Baby Pink Lotion campaign"
-                  width={510}
-                  height={661}
-                />
-              </div>
-            </div>
+              </picture>
+            </figure>
           </div>
-          <div className="results" data-reveal>
-            <div className="results-title">The Impact</div>
-            <div className="res-grid">
-              <div>
-                <CountUp value={400} prefix="$" suffix="MM" />
-                <div className="res-lbl">Portfolio P&amp;L</div>
-              </div>
-              <div>
-                <CountUp value={9.8} suffix="%" />
-                <div className="res-lbl">Sales growth</div>
-              </div>
-              <div>
-                <CountUp value={290} suffix="MM" />
-                <div className="res-lbl">Impressions</div>
-              </div>
-            </div>
-          </div>
+          <Outcome
+            results={[
+              ["3.95B", "media impressions"],
+              ["31K+", "petition signatures"],
+              ["2", "Clio Sports Awards"],
+            ]}
+            borrow="Pick a fight your product has every right to be in. Grass seed had real standing to argue about turf, and the argument earned the media."
+          />
         </section>
 
-        <section className="contact" id="contact">
-          <div className="halo" aria-hidden />
-          <div className="container">
-            <SpringHeadline as="h2" lead="Let's create something" emphasis="amazing." />
-            <div className="contact-cta">
-              <CalendlyButton className="btn">
-                Start a conversation <span>&rarr;</span>
-              </CalendlyButton>
-              <a className="btn-ghost" href="mailto:letstalk@kineticbrandpartners.com">
-                letstalk@kineticbrandpartners.com
-              </a>
+        <section className="case wrap" id="fullseason">
+          <h2>Full Season</h2>
+          <p className="case-meta">
+            Pennington Fertilizer, in-house at Central Garden &amp; Pet
+          </p>
+          <div className="story">
+            <div>
+              <h3>The insight</h3>
+              <p>
+                Millennial homeowners didn&rsquo;t understand the traditional
+                4-step fertilizer program, and didn&rsquo;t want to commit to it.
+                The complexity was keeping them from buying.
+              </p>
+            </div>
+            <div>
+              <h3>The approach</h3>
+              <p>
+                Define and develop a fertilizer you apply once a season. I led
+                cross-functional development and go-to-market, and we won
+                distribution at Walmart.
+              </p>
             </div>
           </div>
+          <div className="media">
+            <VideoFrame src="/videos/GFANA_Hero30_MP4.mp4" poster="/videos/GFANA_Hero30_MP4-poster-1280.webp" label="Brand campaign, 30 seconds" />
+            <VideoFrame src="/videos/GFANA_FERT15.mp4" poster="/videos/GFANA_FERT15-poster-1280.webp" label="Full Season, 15 seconds" />
+          </div>
+          <Outcome
+            results={[
+              ["8.2%", "brand growth, at 4× the category rate"],
+              ["#1", "in Millennial appeal vs. competition (Walmart data)"],
+              ["Multi-SKU", "platform expansion that followed"],
+            ]}
+            borrow="Find the step your customers skip. Taking work off their plate can be a stronger claim than adding a feature."
+          />
         </section>
+
+        <section className="case wrap" id="jnj">
+          <h2>Johnson&rsquo;s Baby</h2>
+          <p className="case-meta">
+            Baby Care, in-house at Johnson &amp; Johnson
+          </p>
+          <div className="story">
+            <div>
+              <h3>The challenge</h3>
+              <p>
+                Baby-care products all start to look alike on the shelf. Johnson&rsquo;s Baby needed to remind moms why they loved it.
+              </p>
+            </div>
+            <div>
+              <h3>The approach</h3>
+              <p>
+                Build reach with &ldquo;Thanks, Mom,&rdquo; an Olympic campaign
+                where athletes thanked their mothers. Debbie Phelps{" "}
+                <em>asked</em> to be in it. Then reinforce the bond between
+                mother and baby through print and digital.
+              </p>
+            </div>
+          </div>
+          <div className="ads">
+            <VideoFrame src="/videos/Thanks-Mom-Cullen.2.mp4#t=4" poster="/videos/Thanks-Mom-Cullen-poster.jpg" label="Thanks, Mom: Cullen Jones" ratio="352/240" />
+            <VideoFrame src="/videos/Thanks-Mom-Debbie.mp4" poster="/videos/Thanks-Mom-Debbie-poster.jpg" label="Thanks, Mom: Debbie Phelps" ratio="352/240" />
+            <figure className="print">
+              <Image src="/images/Gold-shampoo.webp" alt="Johnson's Baby Shampoo print ad: Her eyes will feel the difference" width={400} height={534} />
+              <figcaption>Baby Shampoo print</figcaption>
+            </figure>
+            <figure className="print">
+              <Image src="/images/Pink-lotion.webp" alt="Johnson's Baby Lotion print ad: Smooth and soft, just like mommy" width={510} height={661} />
+              <figcaption>Baby Lotion print</figcaption>
+            </figure>
+          </div>
+          <Outcome
+            results={[
+              ["$400MM", "portfolio P&L"],
+              ["9.8%", "sales growth"],
+              ["290MM", "impressions"],
+            ]}
+            borrow="When the products on the shelf look alike, the feeling is the difference. Choose one your product honestly belongs in, and stay with it."
+          />
+        </section>
+
+        <Contact title="What could your brand borrow?" />
       </main>
-
-      <KineticFooter />
     </div>
   );
 }

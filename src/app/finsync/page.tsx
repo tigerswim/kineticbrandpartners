@@ -3,9 +3,11 @@
 // Golden Thread: Brand-to-Business Translator
 // Brand: Primary #1A2E5C (navy), Secondary #009EC3 (teal), Font: Inter
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "FINSYNC | Dan Hoeller",

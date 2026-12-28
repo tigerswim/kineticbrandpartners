@@ -3,9 +3,11 @@
 // Golden Thread: Player-Coach Builder
 // Primary: #062a49 (Landmark navy) | Secondary: #638092 (Landmark steel blue)
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "Landmark Properties | Dan Hoeller",

@@ -4,10 +4,12 @@
 // Colors: Primary #336195, Secondary #0076bb, Accent #00953b
 // Font: Source Sans Pro / system-ui
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import LTMobileMenu from "@/components/LTMobileMenu";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "LocumTenens.com | Dan Hoeller",

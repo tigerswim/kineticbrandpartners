@@ -1,11 +1,13 @@
 // Stanley Black & Decker Candidate Page
 // Live at: kineticbrandpartners.com/sbd
 
+import "@/app/globals.css";
 import GradientMesh from "@/components/GradientMesh";
 import CalendlyButton from "@/components/CalendlyButton";
 import SBDSlash from "@/components/SBDSlash";
 import SBDMobileMenu from "@/components/SBDMobileMenu";
 import "./page.css";
+import "@/app/critical.css";
 
 export const metadata = {
   title: "Stanley Black & Decker | Dan Hoeller",

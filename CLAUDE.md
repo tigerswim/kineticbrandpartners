@@ -85,38 +85,32 @@ Uses `.env.local` if needed (never commit this file):
 
 - **Framework**: Next.js 15 (static export)
 - **Language**: TypeScript
-- **Fonts**: Bricolage Grotesque (display) + Manrope (text), loaded via `next/font/google`
-- **Styling**: Plain CSS — `src/app/globals.css` (legacy candidate-page styles) + `src/app/kbp-main.css` (main-site refresh, scoped under `.kbp-main`)
+- **Fonts**: Besley 600 (display) + Lato (text, matches the logo wordmark), loaded via `next/font/google`
+- **Styling**: Plain CSS — `src/app/globals.css` (legacy candidate-page styles) + `src/app/site.css` (main site, scoped under `.site`)
 - **Deployment**: Netlify
 
 ## Design System
 
 Three parallel design surfaces live in this repo:
 
-1. **Main site — "Kinetic Dark"** — `/`, `/about`, `/work`. The current main-site design (rebuilt May 2026, repositioned as a consulting practice August 2026): a dark, motion-forward system ("Operator in Motion"). Each page imports `@/app/kinetic.css` and puts `kinetic` on its root `<div>`. Reusable components live in `src/components/kinetic/`: `ParticleField` (cursor-reactive canvas constellation — `scope="page"` on home, `scope="hero"` on inner pages where it fades on scroll), `SpringHeadline` (word-grouped letters that spring from the cursor), `TiltCard`, `FramedImage` (duotone→color frame; optional parallax on an inner wrapper so it never fights the `[data-reveal]` entrance), `CountUp`, `VideoFrame` (calm dark video frame — `/work` only, no tilt on media), and chrome `KineticNav`/`KineticFooter`/`NavScroll`. **Every rule in `kinetic.css` is scoped under `.kinetic`** (tokens live on that class, never `:root`) so nothing leaks to candidate pages. Conventions: the `/work` J&J media row uses **CSS Grid + `align-items:stretch`** for genuinely equal-height columns (not fixed pixel heights); all motion honors `prefers-reduced-motion` (field hidden, spring/parallax/grain off, count-ups show final value, reveals forced visible). The older **KBP refresh** (`kbp-main.css`, scoped under `.kbp-main`) is superseded for these pages but remains in the repo.
+1. **Main site** — `/`, `/about`, `/work` (redesigned December 2026). Light ground, wordmark navy, and the logo teal used as full color blocks. Each page imports `@/app/site.css` and puts `site` on its root `<div>`; **every rule except a small reset is scoped under `.site`**. Components live in `src/components/site/`: `Nav`, `Contact` (closing block plus footer), `HeroLoop` (silent ad loop with a pause control, off under `prefers-reduced-motion`), `VideoFrame`. No scroll reveals or count-ups: stats are plain text in the HTML so crawlers and link previews read the real numbers. The older `kbp-main.css` is unused.
 
-2. **Candidate pages** — `/sbd`, `/gc`, `/ups`, `/ws`, `/keh`, `/locumtenens`, `/finsync`, `/calendly`, `/landmark`. These are unlinked from site navigation and `Disallow`ed in `robots.txt`; they stay live so they can be shared directly as examples. These keep the **legacy Kinetic Flow** styles in `globals.css` plus per-page brand overrides in `src/app/<page>/page.css`. They do **not** import `kinetic.css` or `kbp-main.css`. Each surface is isolated by both import and CSS scope — don't edit one surface's stylesheet for another's changes.
+2. **Candidate pages** — `/sbd`, `/gc`, `/ups`, `/ws`, `/keh`, `/locumtenens`, `/finsync`, `/calendly`, `/landmark`. These are unlinked from site navigation and `Disallow`ed in `robots.txt`; they stay live so they can be shared directly as examples. These keep the **legacy Kinetic Flow** styles in `globals.css` plus per-page brand overrides in `src/app/<page>/page.css`. Each imports `globals.css`, its own `page.css`, then `critical.css`, in that order; `layout.tsx` loads no CSS. They do **not** import `site.css`. Each surface is isolated by both import and CSS scope — don't edit one surface's stylesheet for another's changes.
 
    **Every new candidate page requires:**
    - **Hamburger menu** — create a `<Company>MobileMenu` client component (pattern: `src/components/CalendlyMobileMenu.tsx`). The desktop nav hides at `max-width: 768px`; the hamburger shows. Place `<CompanyMobileMenu />` in the header alongside the desktop `<ul>`. Mobile menu must be a **dropdown** (not full-screen): `position: fixed; top: [nav-height]; left: 0; right: 0` — never use `inset` bottom: 0. Nav header z-index must exceed the dropdown z-index so the X button stays tappable. Dropdown and its `li a` elements must explicitly set `font-family` to the company font — the portal renders outside `.company-page` scope and won't inherit CSS custom properties.
    - **Thanks Mom video height matching** — the two Thanks Mom videos (Cullen: 352×240, Debbie: 320×240) have different aspect ratios. Set `style={{ aspectRatio: "352/240" }}` on **both** `.media-wrapper` divs, and `style={{ height: "100%", objectFit: "contain" }}` on both `<video>` elements. This makes them render at the same height with minimal letterboxing.
 
-**Brand color tokens** (in `kbp-main.css`, under `.kbp-main`):
-- `--ink`: navy from the "Kinetic" wordmark
-- `--accent`: bright cyan from the "netic" highlight (used for backgrounds, dots, hover bgs)
-- `--accent-deep`: deeper teal from the wordmark's right edge (used for **all** accent text — eyebrows, italic emphasis, role labels)
-- Neutrals are tinted toward hue 250 (the logo's blue-violet axis) for cohesion
-
-**Motion**: `ScrollReveal` (IntersectionObserver-driven) toggles `is-revealed` on `[data-reveal]` elements. `HeroHeadline` animates the homepage hero word-by-word on load. Both honor `prefers-reduced-motion`.
+**Main-site color tokens** (in `site.css`, under `.site`): `--navy` for text and buttons, `--teal` for color blocks (navy text on top), `--teal-deep` for underlines and focus rings, `--ground` for the page.
 
 ## Best Practices
 
 1. Run `npm run build` locally before pushing — Netlify will fail if the build breaks
 2. Keep large video files out of git (use `.gitignore`; originals stay local only)
 3. `FFP/` and `impeccable/` are excluded from builds — don't edit them for marketing-site work
-4. Candidate pages each have their own `page.css` for brand-specific overrides — make changes there, not in `kbp-main.css` or `globals.css`
-5. When adding a new main-site page, import `@/app/kbp-main.css` and put `kbp-main` on the root `<div>` alongside `kinetic-page`
+4. Candidate pages each have their own `page.css` for brand-specific overrides — make changes there, not in `site.css` or `globals.css`
+5. When adding a new main-site page, import `@/app/site.css` and put `site` on the root `<div>`
 
 ---
 
-**Last Updated**: August 2026
+**Last Updated**: December 2026
